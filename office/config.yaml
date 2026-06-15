@@ -1,0 +1,54 @@
+# Office Deployment Configuration (DRY source of truth)
+# Run `python generate_config.py` to produce Configuration.xml
+
+configuration_id: "e67730ab-d60e-491d-88f2-3853f5e28e76"
+
+add:
+  office_client_edition: "64"
+  channel: "PerpetualVL2021"
+
+# Shared settings applied to ALL products
+shared:
+  language: "es-es"
+  exclude_apps:
+    - Lync
+    - OneDrive
+    - OneNote
+
+products:
+  - id: ProPlus2021Volume
+    pidkey: "FXYTK-NJJ8C-GB6DW-3DYQT-6F7TH"
+  - id: VisioPro2021Volume
+    pidkey: "KNH8D-FGHT4-T8RK3-CTDYJ-K2HT4"
+  - id: ProjectPro2021Volume
+    pidkey: "FTNWT-C6WBT-8HMGF-K9PRX-QV9H8"
+
+properties:
+  SharedComputerLicensing: "0"
+  FORCEAPPSHUTDOWN: "FALSE"
+  DeviceBasedLicensing: "0"
+  SCLCacheOverride: "0"
+  AUTOACTIVATE: "1"
+
+updates:
+  enabled: "TRUE"
+
+app_settings:
+  - app: excel16
+    key: "software\\microsoft\\office\\16.0\\excel\\options"
+    name: defaultformat
+    value: "51"
+    type: REG_DWORD
+    setting_id: L_SaveExcelfilesas
+  - app: ppt16
+    key: "software\\microsoft\\office\\16.0\\powerpoint\\options"
+    name: defaultformat
+    value: "27"
+    type: REG_DWORD
+    setting_id: L_SavePowerPointfilesas
+  - app: word16
+    key: "software\\microsoft\\office\\16.0\\word\\options"
+    name: defaultformat
+    value: ""
+    type: REG_SZ
+    setting_id: L_SaveWordfilesas
