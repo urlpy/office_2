@@ -1,3 +1,12 @@
+<!--
+  Office LTSC 2021 Deployment Configuration
+  NOTE: The PIDKEY values below are Microsoft's publicly documented
+  Generic Volume License Keys (GVLKs) for KMS client activation.
+  They are NOT secret and are published at:
+  https://learn.microsoft.com/en-us/deployoffice/vlactivation/gvlks
+  These keys only enable KMS-based activation against an organization's
+  KMS server - they do not activate Office on their own.
+-->
 <Configuration ID="e67730ab-d60e-491d-88f2-3853f5e28e76">
   <Add OfficeClientEdition="64" Channel="PerpetualVL2021">
     <Product ID="ProPlus2021Volume" PIDKEY="FXYTK-NJJ8C-GB6DW-3DYQT-6F7TH">
